@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart EV Parking & Wireless Charging System</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bolt logo-icon-blue"></i>
+                <i class="fa-solid fa-car logo-icon-yellow"></i>
+                <span>Smart<span class="text-blue">EV</span>Park</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#concept">Concept</a></li>
+                <li><a href="#parking">Parking</a></li>
+                <li><a href="#ev-charging">EV Charging</a></li>
+                <li><a href="#iot-dashboard">Dashboard</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#technologies">Tech</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <img src="hero_bg.png" alt="Futuristic Smart Parking" class="hero-bg-image">
+        
+        <div class="hero-content reveal">
+            <h1 class="glitch-text">Smart Parking and <span class="text-blue text-glow-blue">Wireless EV Charging</span> System</h1>
+            <p class="subtitle">An IoT-based intelligent solution for modern cities. Seamlessly find parking and charge your vehicle autonomously.</p>
+            <div class="hero-buttons">
+                <a href="#concept" class="btn btn-primary glow-yellow">Explore System</a>
+                <a href="#iot-dashboard" class="btn btn-secondary glow-blue">Live Dashboard</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section id="concept" class="concept-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>The <span class="text-yellow">Concept</span></h2>
+                <p>Revolutionizing Urban Mobility</p>
+            </div>
+            
+            <div class="concept-grid">
+                <div class="concept-card reveal slide-left">
+                    <div class="icon-box glow-yellow"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Reduces Time & Congestion</h3>
+                    <p>Drivers spend an average of 20 minutes looking for parking. Our system directs you straight to an available slot, minimizing traffic congestion and saving valuable time.</p>
+                </div>
+                
+                <div class="concept-card reveal slide-up">
+                    <div class="icon-box glow-blue"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>ESP32 & Sensors</h3>
+                    <p>Powered by advanced ultrasonic and IR sensors connected to an ESP32 microcontroller, ensuring 99.9% accuracy in vehicle detection and slot availability updates.</p>
+                </div>
+                
+                <div class="concept-card reveal slide-right">
+                    <div class="icon-box glow-yellow"><i class="fa-solid fa-database"></i></div>
+                    <h3>Real-time Data & Firebase</h3>
+                    <p>All sensor data is instantly synced to Firebase cloud storage. This enables real-time monitoring on the dashboard, meaning you see updates the millisecond they happen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parking System Section -->
+    <section id="parking" class="parking-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Intelligent <span class="text-yellow text-glow-yellow">Parking</span></h2>
+                <p>Advanced Slot Management</p>
+            </div>
+            
+            <div class="parking-content">
+                <div class="parking-info reveal slide-left">
+                    <h3>Flexible Parking Modes</h3>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fa-solid fa-calendar-check text-yellow"></i>
+                            <div>
+                                <h4>Paid / Pre-Booking</h4>
+                                <p>Reserve your premium slot in advance with our UI-based payment system. Guaranteed parking upon arrival.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-car-side text-yellow"></i>
+                            <div>
+                                <h4>Free Parking</h4>
+                                <p>First-come-first-serve basis with real-time slot detection using IoT sensors. Just drive in and park.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-door-open text-yellow"></i>
+                            <div>
+                                <h4>Automatic Gate Control</h4>
+                                <p>Servo-driven boom barriers open automatically upon verified booking or available free slots.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="parking-ui-preview reveal slide-right">
+                    <div class="ui-card">
+                        <div class="ui-header">
+                            <h4>Live Floor Map</h4>
+                            <span class="badge badge-yellow">Level B1</span>
+                        </div>
+                        <div class="parking-grid-preview">
+                            <div class="slot-preview empty"><i class="fa-solid fa-square-parking"></i><span>A1</span></div>
+                            <div class="slot-preview occupied"><i class="fa-solid fa-car"></i><span>A2</span></div>
+                            <div class="slot-preview empty"><i class="fa-solid fa-square-parking"></i><span>A3</span></div>
+                            <div class="slot-preview occupied"><i class="fa-solid fa-car"></i><span>A4</span></div>
+                            <div class="slot-preview occupied"><i class="fa-solid fa-car"></i><span>A5</span></div>
+                            <div class="slot-preview empty"><i class="fa-solid fa-square-parking"></i><span>A6</span></div>
+                        </div>
+                        <div class="ui-legend">
+                            <span class="legend-item"><div class="box empty-box"></div> Available (Green)</span>
+                            <span class="legend-item"><div class="box occupied-box"></div> Occupied (Red)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EV Charging Section -->
+    <section id="ev-charging" class="ev-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Wireless <span class="text-blue text-glow-blue">EV Charging</span></h2>
+                <p>The Future of Energy Transfer</p>
+            </div>
+            
+            <div class="ev-content">
+                <div class="ev-visual reveal slide-left">
+                    <div class="charging-animation-container">
+                        <img src="ev_charge.png" alt="Wireless EV Charging" class="ev-car-img">
+                        <div class="power-waves">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="transmitter-coil"></div>
+                    </div>
+                </div>
+                
+                <div class="ev-info reveal slide-right">
+                    <h3>Electromagnetic Induction</h3>
+                    <p>Experience true wireless freedom. A transmitter coil installed securely under the parking surface generates an alternating magnetic field. A receiver coil inside your EV picks up this field and converts it back into electricity to charge your battery.</p>
+                    
+                    <div class="charging-stats-dashboard">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-battery-three-quarters text-blue"></i>
+                            <div class="stat-details">
+                                <span class="label">Battery</span>
+                                <span class="value" id="battery-val">74%</span>
+                            </div>
+                            <div class="progress-bg"><div class="progress-fill glow-blue" style="width: 74%;"></div></div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <i class="fa-solid fa-gauge-high text-blue"></i>
+                            <div class="stat-details">
+                                <span class="label">Speed</span>
+                                <span class="value">11 kW</span>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <i class="fa-solid fa-stopwatch text-blue"></i>
+                            <div class="stat-details">
+                                <span class="label">ETA</span>
+                                <span class="value">1h 15m</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IoT Monitoring Dashboard -->
+    <section id="iot-dashboard" class="dashboard-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>IoT & <span class="text-yellow">Monitoring</span></h2>
+                <p>Live Real-Time Data Analytics</p>
+            </div>
+            
+            <p class="dashboard-intro reveal">Sensors detect the vehicle ➔ Data sent to ESP32 ➔ Uploaded to Firebase ➔ Visualized on Dashboard.</p>
+
+            <div class="dashboard-grid reveal">
+                <!-- Overview Cards -->
+                <div class="dash-card counter-card border-yellow">
+                    <div class="dash-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div class="dash-data">
+                        <h3>Total Slots</h3>
+                        <p class="counter">50</p>
+                    </div>
+                </div>
+                
+                <div class="dash-card counter-card border-green">
+                    <div class="dash-icon"><i class="fa-solid fa-check-circle"></i></div>
+                    <div class="dash-data">
+                        <h3>Available</h3>
+                        <p class="counter" id="dash-avail">32</p>
+                    </div>
+                </div>
+                
+                <div class="dash-card counter-card border-red">
+                    <div class="dash-icon"><i class="fa-solid fa-car"></i></div>
+                    <div class="dash-data">
+                        <h3>Occupied</h3>
+                        <p class="counter" id="dash-occ">18</p>
+                    </div>
+                </div>
+
+                <div class="dash-card counter-card border-blue">
+                    <div class="dash-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="dash-data">
+                        <h3>EVs Charging</h3>
+                        <p class="counter" id="dash-charging">5</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active Charging Status -->
+            <div class="charging-status-panel reveal slide-up">
+                <h3>Active Charging Sessions</h3>
+                <div class="session-list">
+                    <div class="session-item">
+                        <div class="session-info">
+                            <span class="slot-id">Slot A2</span>
+                            <span class="car-model">Tesla Model 3</span>
+                        </div>
+                        <div class="session-progress">
+                            <div class="bar-bg"><div class="bar-fill glow-blue" style="width: 85%;"></div></div>
+                            <span class="percentage">85%</span>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-info">
+                            <span class="slot-id">Slot B5</span>
+                            <span class="car-model">Nissan Leaf</span>
+                        </div>
+                        <div class="session-progress">
+                            <div class="bar-bg"><div class="bar-fill glow-blue" style="width: 42%;"></div></div>
+                            <span class="percentage">42%</span>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-info">
+                            <span class="slot-id">Slot C1</span>
+                            <span class="car-model">Hyundai Ioniq</span>
+                        </div>
+                        <div class="session-progress">
+                            <div class="bar-bg"><div class="bar-fill glow-blue" style="width: 12%;"></div></div>
+                            <span class="percentage">12%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Working Process Section -->
+    <section id="process" class="process-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>How It <span class="text-blue">Works</span></h2>
+                <p>Step-by-Step Autonomous Process</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal slide-left">
+                    <div class="timeline-dot glow-yellow">1</div>
+                    <div class="timeline-content">
+                        <h3>Vehicle Entry</h3>
+                        <p>IR sensors detect the incoming vehicle. The automatic boom barrier verifies booking or checks for free slots before granting access.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal slide-right">
+                    <div class="timeline-dot glow-yellow">2</div>
+                    <div class="timeline-content">
+                        <h3>Slot Detection</h3>
+                        <p>Ultrasonic sensors placed at each slot constantly monitor occupancy. They instantly detect when a car parks.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal slide-left">
+                    <div class="timeline-dot glow-blue">3</div>
+                    <div class="timeline-content">
+                        <h3>Cloud Synchronization</h3>
+                        <p>The ESP32 microcontroller processes the sensor data and securely transmits it to the Firebase cloud in real-time.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal slide-right">
+                    <div class="timeline-dot glow-blue">4</div>
+                    <div class="timeline-content">
+                        <h3>Wireless Charging Begins</h3>
+                        <p>If an EV is detected in a charging slot, the system aligns coils and automatically initiates electromagnetic induction charging.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="tech-section section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Built With <span class="text-yellow">Technologies</span></h2>
+                <p>The Tech Stack Powering the System</p>
+            </div>
+            
+            <div class="tech-grid reveal">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h4>ESP32</h4>
+                    <p>Microcontroller</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-database"></i></div>
+                    <h4>Firebase</h4>
+                    <p>Real-time DB</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-brands fa-html5"></i> <i class="fa-brands fa-css3-alt"></i> <i class="fa-brands fa-js"></i></div>
+                    <h4>Web Tech</h4>
+                    <p>HTML/CSS/JS</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h4>Sensors</h4>
+                    <p>IR & Ultrasonic</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-charging-station"></i></div>
+                    <h4>Wireless Modules</h4>
+                    <p>Induction Coils</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Smart<span class="text-blue">EV</span>Park</h3>
+                    <p>Next-generation smart parking and wireless charging infrastructure for sustainable cities.</p>
+                </div>
+                <div class="footer-details">
+                    <h4>Project Details</h4>
+                    <p><strong>Developed By:</strong> [Student Name]</p>
+                    <p><strong>College:</strong> [College Name]</p>
+                    <p><strong>Year:</strong> 2026</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Smart EV Parking & Wireless Charging System. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
